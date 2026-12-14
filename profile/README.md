@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/vaca-icono-app.svg" width="140" alt="Isotipo de Vaka" />
+</p>
+
 # Vaka — Organización & Equipo
 
 ¡Te damos la bienvenida a la organización de **Vakalabs**! 
