@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs><clipPath id="cabeza"><path d="M119,72 L161,72 Q174,72 177,84 L191,158 Q194,176 178,176 L102,176 Q86,176 89,158 L103,84 Q106,72 119,72 Z"/></clipPath></defs>
+<rect width="512" height="512" rx="115" fill="#FF8DA5"/>
+<g transform="translate(-82.8,-21.1) scale(2.42)">
+<g id="cuerno-izquierdo"><ellipse cx="119" cy="64" rx="7" ry="11" fill="#F3EAD8" stroke="#2B1A16" stroke-width="3"/></g>
+<g id="cuerno-derecho"><ellipse cx="161" cy="64" rx="7" ry="11" fill="#F3EAD8" stroke="#2B1A16" stroke-width="3"/></g>
+<g id="oreja-izquierda-negra"><ellipse cx="84" cy="104" rx="16" ry="9" fill="#141211" stroke="#2B1A16" stroke-width="3" transform="rotate(-18 84 104)"/><ellipse cx="84" cy="104" rx="8" ry="4.5" fill="#FF8DA5" transform="rotate(-18 84 104)"/></g>
+<g id="oreja-derecha-blanca"><ellipse cx="196" cy="104" rx="16" ry="9" fill="#FAF7F2" stroke="#2B1A16" stroke-width="3" transform="rotate(18 196 104)"/><ellipse cx="196" cy="104" rx="8" ry="4.5" fill="#FF8DA5" transform="rotate(18 196 104)"/></g>
+<g id="cabeza-forma"><path d="M119,72 L161,72 Q174,72 177,84 L191,158 Q194,176 178,176 L102,176 Q86,176 89,158 L103,84 Q106,72 119,72 Z" fill="#FAF7F2" stroke="#2B1A16" stroke-width="3"/></g>
+<g id="cabeza-copete"><g clip-path="url(#cabeza)"><path d="M92,56 L194,56 L188,92 Q152,102 124,94 Q104,90 92,116 L70,112 L72,56 Z" fill="#141211"/></g></g>
+<g id="ceja-izquierda"><path d="M110,122 Q121,118 132,121" fill="none" stroke="#141211" stroke-width="5" stroke-linecap="round"/></g>
+<g id="ceja-derecha"><path d="M148,116 Q159,108 170,114" fill="none" stroke="#141211" stroke-width="5" stroke-linecap="round"/></g>
+<g id="ojo-izquierdo"><path d="M109.4,137 A12,12 0 1 0 132.6,137 Z" fill="#141211"/></g>
+<g id="ojo-derecho"><path d="M152.4,130 A12,12 0 1 0 165.6,130 Z" fill="#141211"/></g>
+<g id="hocico"><ellipse cx="140" cy="160" rx="18" ry="10" fill="#FF9DB4"/><circle cx="134" cy="156" r="2.3" fill="#2B1A16"/><circle cx="146" cy="156" r="2.3" fill="#2B1A16"/></g>
+<g id="boca"><path d="M131,163 Q139,169 150,159" fill="none" stroke="#2B1A16" stroke-width="3.2" stroke-linecap="round"/></g>
+</g>
+</svg>
